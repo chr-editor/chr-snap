@@ -32,8 +32,6 @@ apps:
     command: usr/bin/chr
     environment:
       LD_LIBRARY_PATH: "$SNAP/usr/lib/${CRAFT_ARCH_TRIPLET}"
-    plugs:
-      - home
 
 parts:
   termpaint:
